@@ -1,4 +1,4 @@
-[Home](Home) › [Home Assistant](Home-Assistant) › [Helm](Home-Assistant-Helm)
+[Home](Home) › [Home Assistant](Home-Assistant) › [Helm](Helm-Dashboard)
 
 # Helm › Route (ETA & waypoints)
 
