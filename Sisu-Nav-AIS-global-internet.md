@@ -4,8 +4,6 @@
 
 Internet AIS (AISStream.io) beyond VHF range — violet dots, separate from the boat's own AIS layer. Not for collision avoidance.
 
-> ❌ Known broken — see the issue tracker.
-
 ## How to get there
 Sisu Nav → **Layers** (top of map) → **AIS (global, internet)**
 
@@ -16,4 +14,4 @@ Toggle; click a dot for MMSI/name/SOG.
 On the boat's Sisu Wi-Fi/LAN with the F8 running; internet for forecast/online layers; `AISSTREAM_API_KEY` configured
 
 ## What you should see
-Violet dots in the view on a ~1 min poll. Currently the feed reports `connected: false` (WebSocket error) — see #170.
+Violet dots in the view on a ~1 min poll. If AISStream refuses connections the panel shows the error and the server retries every ≤60 s on its own.
