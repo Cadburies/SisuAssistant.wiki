@@ -14,4 +14,4 @@ None day to day; Grafana reads the buckets.
 On the boat's Sisu Wi-Fi/LAN; F8 InfluxDB running
 
 ## What you should see
-InfluxDB `/health` passes; Grafana panels show recent data. Known issue #169: bucket `Sisu_1m` is missing, so ≥1 h views are empty.
+InfluxDB `/health` passes; Grafana panels show recent data.

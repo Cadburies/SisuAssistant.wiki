@@ -14,4 +14,4 @@ Choose **Mode**: Off (no stream), On (live stream), Sentry (motion → burst + t
 Camera powered on the PoE switch
 
 ## What you should see
-Mode shows the choice; stream live when reachable; last snapshot summary names the trigger and time. Known issue #167: in Sentry the timed snapshot records a new time even when the camera is offline.
+Mode shows the choice; stream live when reachable; last snapshot summary names the trigger and time. While the camera is offline no snapshot is taken and the last-snapshot time does not move.
