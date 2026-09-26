@@ -1,0 +1,17 @@
+[Home](Home) › [F8 server](F8-server) › [Grafana](Grafana-Home)
+
+# Grafana › Engine & Navigation
+
+Engine and navigation history (17 panels).
+
+## How to get there
+Grafana → Dashboards → **Engine & Navigation** · `http://192.168.0.21:3001/d/sisu-engine-nav`
+
+## What it does
+Pick a time range; hover for values.
+
+## Before you start
+On the boat's Sisu Wi-Fi/LAN; Grafana login
+
+## What you should see
+Panels draw recent data from `Sisu_raw` (short windows) or `Sisu_1m` (≥1 h); frozen NMEA quantities show flat lines (#162).

@@ -1,7 +1,9 @@
 **[Home](Home)**
 
+- [Network](Network-Vessel-networks)
 - [Home Assistant](Home-Assistant)
   - [Alternators](Alternators-Dashboard)
+  - [Cameras](Home-Assistant-Cameras)
   - [Engine room](Engine-room-Dashboard)
   - [Freezer](Freezer-Dashboard)
   - [Helm](Helm-Dashboard)
@@ -9,5 +11,9 @@
   - [Power](Power-Dashboard)
   - [Sisu](Sisu-Vessel-board)
   - [Sources](Sources-Dashboard)
+  - [Trending](Home-Assistant-Trending)
   - [Water](Water-Dashboard)
   - [Weather TWD](Weather-TWD-Dashboard)
+- [F8 server](F8-server)
+  - [Grafana](Grafana-Home)
+  - [Signal K](Signal-K-Server-admin)

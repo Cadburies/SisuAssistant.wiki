@@ -1,0 +1,17 @@
+[Home](Home) › [F8 server](F8-server) › [Grafana](Grafana-Home)
+
+# Grafana › WeatherAWA
+
+Apparent wind speed/angle history (20 panels).
+
+## How to get there
+Grafana → Dashboards → **WeatherAWA** · `http://192.168.0.21:3001/d/sisu-weather`
+
+## What it does
+Pick a time range; hover for values.
+
+## Before you start
+On the boat's Sisu Wi-Fi/LAN; Grafana login
+
+## What you should see
+Panels draw recent data from `Sisu_raw` (short windows) or `Sisu_1m` (≥1 h); frozen NMEA quantities show flat lines (#162).
