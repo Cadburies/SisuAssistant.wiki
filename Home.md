@@ -5,3 +5,4 @@ Every screen, button and page of the Sisu Assistant system: where it is, how to 
 - **[Network](Network-Vessel-networks)**
 - **[Home Assistant](Home-Assistant)**
 - **[F8 server](F8-server)**
+- **[Sisu Nav](Sisu-Nav-App)**

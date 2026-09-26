@@ -14,4 +14,4 @@ Pick a time range; hover for values.
 On the boat's Sisu Wi-Fi/LAN; Grafana login
 
 ## What you should see
-Panels draw recent data from `Sisu_raw` (short windows) or `Sisu_1m` (≥1 h); frozen NMEA quantities show flat lines (#162).
+Panels draw recent data from `Sisu_raw` (short windows) or `Sisu_1m` (≥1 h); frozen NMEA quantities show flat lines (#162). Known issue #169: bucket `Sisu_1m` is missing, so ≥1 h views are empty.
