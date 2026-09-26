@@ -14,4 +14,4 @@ Display only.
 Freezer controller online
 
 ## What you should see
-Battery ~12–13 V, compressor cycling on/off, alarms `off`, Online `on`. Known issue #164: Online can read `on` while the controller is offline.
+Battery ~12–13 V, compressor cycling on/off, alarms `off`, Online `on`. Online `off` whenever the controller is not reachable.

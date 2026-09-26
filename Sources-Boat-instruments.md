@@ -14,4 +14,4 @@ Display only.
 On the boat's Sisu Wi-Fi/LAN
 
 ## What you should see
-`on` = data flowing; Alternators and Levels `off` until those Marine Boards are fitted (#11, #2). Known issue #164: Freezer shows online even when the controller is offline.
+`on` = data flowing; Alternators and Levels `off` until those Marine Boards are fitted (#11, #2).
