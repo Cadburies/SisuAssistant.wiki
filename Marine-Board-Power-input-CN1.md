@@ -10,8 +10,5 @@ Connector **CN1** on the board edge
 ## What it does
 Wire battery + and GND; 9–15 V DC.
 
-## Before you start
-Physical access to the board; power off before wiring
-
 ## What you should see
 3.3 V logic up; relay/PWM/4–20 mA only work with 12 V (not USB).

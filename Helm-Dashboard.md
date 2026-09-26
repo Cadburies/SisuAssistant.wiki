@@ -4,6 +4,8 @@
 
 Helm dashboard: status chips, active route, NMEA instruments, anchor watch with map, and links to the other systems.
 
+**Before you start:** On the boat's Sisu Wi-Fi/LAN
+
 - [Helm › Anchor watch](Helm-Anchor-watch) — Anchor watch: arm the alarm, set the drop point, radius and breach delay, see distance/bearing to the drop and both positions on a map.
 - [Helm › NMEA instruments](Helm-NMEA-instruments) — Live NMEA values from the kernel (YDWG first, DataHub on failover): SOG, COG, depth, apparent wind, magnetic heading, position and fix.
 - [Helm › Onboard systems links](Helm-Onboard-systems-links) — Link list to Signal K/KIP on the F8 and to the other HA dashboards.

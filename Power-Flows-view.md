@@ -10,8 +10,5 @@ HA → **Power** → top tab **Flows** · `http://192.168.0.20:8123/lovelace-pow
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 ASCII flow diagram and a note on HA's Energy menu; the graph stays flat while the alternator boards are offline.

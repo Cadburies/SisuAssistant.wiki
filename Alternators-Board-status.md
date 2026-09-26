@@ -10,8 +10,5 @@ HA → **Alternators** → first section · `http://192.168.0.20:8123/lovelace-a
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 Boards `off` and voltages `unavailable` until the boards are on the LAN; legend reads green < setpoint (orange) < hard (red) < scale max.

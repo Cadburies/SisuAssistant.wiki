@@ -12,8 +12,5 @@ Board status LED and buzzer (with tone), runtime debug level, last reset reason 
 ## What it does
 Toggle LED/buzzer (test), set tone, set log level 0–3; no effect on charging.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN (the router forwards to Sisu-IoT); device powered; Port Marine Board fitted and online (#11)
-
 ## What you should see
 LED/buzzer respond immediately; reset reason names the last boot cause.

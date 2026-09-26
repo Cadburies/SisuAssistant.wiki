@@ -10,8 +10,5 @@ Grafana → Dashboards → **WeatherAWA** · `http://192.168.0.21:3001/d/sisu-we
 ## What it does
 Pick a time range; hover for values.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN; Grafana login
-
 ## What you should see
 Panels draw recent data from `Sisu_raw` (short windows) or `Sisu_1m` (≥1 h); gaps or flat lines where the NMEA feed was silent.

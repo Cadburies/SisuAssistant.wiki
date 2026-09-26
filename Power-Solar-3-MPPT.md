@@ -10,8 +10,5 @@ HA → **Power** → section **Solar (3× MPPT)** · `http://192.168.0.20:8123/l
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 Watts per array summing to the total; yield in kWh growing through the day; state `bulk`/`absorption`/`float` by day, `off` at night.

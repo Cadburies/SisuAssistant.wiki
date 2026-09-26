@@ -4,6 +4,8 @@
 
 True-wind-at-anchor dashboard: forecast, live wind with TWD compass, wind history at four time scales, and atmosphere.
 
+**Before you start:** On the boat's Sisu Wi-Fi/LAN
+
 - [Weather TWD › Atmosphere](Weather-TWD-Atmosphere) — Air and water temperature, barometric pressure, humidity and a pressure history graph.
 - [Weather TWD › Forecast](Weather-TWD-Forecast) — Local weather forecast card (Met.no).
 - [Weather TWD › Right now](Weather-TWD-Right-now) — Apparent and true wind speed, 6 h max TWS, true wind direction and a compass rose showing TWD.

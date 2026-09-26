@@ -13,7 +13,7 @@ HA → **Water** → section **Tanks** · `http://192.168.0.20:8123/lovelace-wat
 Display only.
 
 ## Before you start
-Levels Marine Board online (#2)
+Levels Marine Board online
 
 ## What you should see
 Percentages and litres once the levels board is fitted; until then `unavailable` and tanks-present `off`.

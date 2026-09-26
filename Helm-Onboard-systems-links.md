@@ -10,8 +10,5 @@ HA → **Helm** → section **Links** · `http://192.168.0.20:8123/lovelace-helm
 ## What it does
 Tap a link → opens Signal K/KIP (`http://192.168.0.21:3000`) or the named dashboard.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 Links open their targets; Signal K needs the F8 stack running.

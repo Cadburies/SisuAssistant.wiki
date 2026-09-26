@@ -4,6 +4,8 @@
 
 Grafana on the F8 for long-range charts from InfluxDB: power & charging, engine & navigation, tanks & watermaker, wind (AWA and TWD).
 
+**Before you start:** On the boat's Sisu Wi-Fi/LAN; Grafana login
+
 - [Grafana › Engine & Navigation](Grafana-Engine-Navigation) — Engine and navigation history (17 panels).
 - [Grafana › Power & Charging](Grafana-Power-Charging) — House bank, solar and alternator charging trends (20 panels).
 - [Grafana › Tanks & Watermaker](Grafana-Tanks-Watermaker) — Tank levels and watermaker runs (6 panels).

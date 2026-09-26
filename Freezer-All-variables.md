@@ -16,4 +16,4 @@ Change **Debug level** → sets the controller's log verbosity (0–3).
 Freezer controller online
 
 ## What you should see
-Every row filled while the controller is online, including debug level and reset reason (ids corrected in #163; confirm when the freezer is back, #172).
+Every row filled while the controller is online, including debug level and reset reason (ids corrected in; confirm when the freezer is back,).

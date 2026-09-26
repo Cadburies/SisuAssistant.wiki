@@ -10,8 +10,5 @@ Saloon display → Home (first page; swipe right from Wind)
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN (the router forwards to Sisu-IoT); device powered
-
 ## What you should see
 Tiles fill within a minute of boot; depth/wind tiles go blank if the NMEA feed goes silent (HA marks them unavailable after 30 s).

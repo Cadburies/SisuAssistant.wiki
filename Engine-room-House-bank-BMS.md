@@ -10,8 +10,5 @@ HA → **Engine** → section **House Bank (BMS)** · `http://192.168.0.20:8123/
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 SoC %, voltage ~13 V, consumed Ah counting since last full; time-to-go `unavailable` while charging.

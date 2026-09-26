@@ -13,7 +13,7 @@ HA → **Engine** → section **Firmware diagnostics** · `http://192.168.0.20:8
 Change **Debug level** → sets the board's runtime log verbosity (0 = quiet … 3 = verbose); no effect on charging.
 
 ## Before you start
-Both Marine Boards online (#11)
+Both Marine Boards online
 
 ## What you should see
-Rows show the level, a reset reason like `Power on` and loop time in ms once the boards register (ids corrected in #163; still to be confirmed on first registration).
+Rows show the level, a reset reason like `Power on` and loop time in ms once the boards register (ids corrected in; still to be confirmed on first registration).

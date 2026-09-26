@@ -10,8 +10,5 @@ HA → **Sources** → section **3 · Boat instruments** · `http://192.168.0.20
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
-`on` = data flowing; Alternators and Levels `off` until those Marine Boards are fitted (#11, #2).
+`on` = data flowing; Alternators and Levels `off` until those Marine Boards are fitted.

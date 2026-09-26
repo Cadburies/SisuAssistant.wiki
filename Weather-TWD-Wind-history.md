@@ -10,8 +10,5 @@ HA → **Weather TWD** → sections **Last 5 minutes … Last 7 days** · `http:
 ## What it does
 Display only; hover for values.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 Pairs of graphs per time scale; long spans show wind shifts and gust patterns.

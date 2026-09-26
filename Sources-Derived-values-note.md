@@ -10,8 +10,5 @@ HA → **Sources** → section **5 · Derived** · `http://192.168.0.20:8123/lov
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
-Text with the current wind path; `none` is the #49 failure mode this screen exists to show.
+Text with the current wind path; `none` is the failure mode this screen exists to show.

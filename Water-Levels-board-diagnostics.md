@@ -13,7 +13,7 @@ HA → **Water** → section **Levels board diagnostics** · `http://192.168.0.2
 Change **Debug level** → sets the board's log verbosity (0–3).
 
 ## Before you start
-Levels board online (#2)
+Levels board online
 
 ## What you should see
-Level, reset reason and loop time once the levels board is on the LAN (#2); ids to be confirmed on first registration (#163).
+Level, reset reason and loop time once the levels board is on the LAN; ids to be confirmed on first registration.

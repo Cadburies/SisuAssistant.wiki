@@ -13,7 +13,7 @@ Hard faults (stale sensor, current/voltage/temperature ceiling) latch the field 
 Clears the latch; the controller restarts from zero if the cause is gone. ⚠️ Safety-critical.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN (the router forwards to Sisu-IoT); device powered; Starboard Marine Board fitted and online (#11); human on board; cause of the fault understood
+Also: human on board; cause of the fault understood
 
 ## What you should see
 Fault-latched goes off; if the cause persists it re-latches immediately.

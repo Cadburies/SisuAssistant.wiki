@@ -4,6 +4,8 @@
 
 The main Home Assistant board for Sisu: header, sea & sky, source health, live status, cameras and shortcuts to every other dashboard.
 
+**Before you start:** On the boat's Sisu Wi-Fi/LAN
+
 - [Sisu › Cameras (mode & snapshots)](Sisu-Cameras-mode-snapshots) — Aft and forward camera columns: mode selector (Off / On / Sentry), live stream when on, motion flag and last snapshot with its summary.
 - [Sisu › Cameras view](Sisu-Cameras-view) — Full-size camera view: toggle Forward and/or Aft; one stream fills the screen, both show side by side.
 - [Sisu › Header & forecast](Sisu-Header-forecast) — Top card: date/time, house bank voltage and SoC, alternator charge summary, and the local weather forecast.

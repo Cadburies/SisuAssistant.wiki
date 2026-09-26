@@ -10,8 +10,5 @@ HA → **Engine** → section **Alternators** · `http://192.168.0.20:8123/lovel
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
-Gauges live once the boards are on the LAN; until then `unavailable` (#11).
+Gauges live once the boards are on the LAN; until then `unavailable`.

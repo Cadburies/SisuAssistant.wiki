@@ -10,8 +10,5 @@ HA → **Helm** → section **NMEA instruments (YDWG → DataHub)** · `http://1
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 Values update every few seconds; `has fix` = on; position shown in decimal degrees. If the NMEA gateway goes silent, values turn `unavailable` after 30 s instead of freezing.

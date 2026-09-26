@@ -10,8 +10,5 @@ HA → **Alternators** → section **BMS / Pack** · `http://192.168.0.20:8123/l
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 BMS state like `charging`, SoC in %, alarm `off`, detail `none` in normal operation.

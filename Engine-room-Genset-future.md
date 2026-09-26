@@ -12,8 +12,5 @@ HA → **Engine** → section **Genset** · `http://192.168.0.20:8123/lovelace-e
 ## What it does
 The start/stop/preheat switches are placeholders — not wired to any hardware yet.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 Status reads `awaiting marine board`; switches `off`; sensors `unavailable`.

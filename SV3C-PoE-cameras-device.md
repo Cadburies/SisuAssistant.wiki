@@ -16,4 +16,4 @@ Camera settings on the device; modes from HA (Cameras).
 On the boat LAN; PoE switch powered
 
 ## What you should see
-Web UI and ONVIF answer. Observed offline 2026-09-26 (#172).
+Web UI and ONVIF answer. Observed offline 2026-09-26.

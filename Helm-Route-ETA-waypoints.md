@@ -11,7 +11,7 @@ HA → sidebar **Helm** → grid **Route** (2nd grid, under the status chips) ·
 Display only — no tap/hold actions.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN; a route activated in Signal K (Freeboard, KIP or Sisu Nav › Route)
+Also: a route activated in Signal K (Freeboard, KIP or Sisu Nav › Route)
 
 ## What you should see
 *Active route* shows the route name; values refresh each poll. No route → *Active route* = `No active route`, the six sensors `unavailable`.

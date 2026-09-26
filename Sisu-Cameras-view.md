@@ -10,8 +10,5 @@ HA → **Sisu** → top tab **Cameras** · `http://192.168.0.20:8123/lovelace/ca
 ## What it does
 Tap **Forward** / **Aft** toggles to choose which streams show.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 With neither selected: `Select Forward and/or Aft above to view.`; selected streams show live video when the cameras are reachable.

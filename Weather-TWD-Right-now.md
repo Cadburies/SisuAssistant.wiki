@@ -10,8 +10,5 @@ HA → **Weather TWD** → section **Right now** · `http://192.168.0.20:8123/lo
 ## What it does
 Display only.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 Speeds in kn and TWD in ° with the compass needle matching; TWS max (6h) can read `unknown` shortly after an HA restart. If the NMEA gateway goes silent, wind values turn `unavailable` after 30 s.

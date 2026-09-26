@@ -16,4 +16,4 @@ None from HA except reading; settings on the GX itself.
 On the boat LAN; GX powered
 
 ## What you should see
-MQTT 1883 answers and HA's Victron source is on. Observed offline from ~14:40 UTC 2026-09-26 (#172).
+MQTT 1883 answers and HA's Victron source is on. Observed offline from ~14:40 UTC 2026-09-26.

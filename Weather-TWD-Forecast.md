@@ -10,8 +10,5 @@ HA → **Weather TWD** → first section · `http://192.168.0.20:8123/lovelace-w
 ## What it does
 Tap the card for hourly/daily detail.
 
-## Before you start
-On the boat's Sisu Wi-Fi/LAN
-
 ## What you should see
 Current condition icon and temperature with the coming days.

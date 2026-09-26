@@ -4,6 +4,8 @@
 
 Sisu Marine Board: ESP32-S3 controller with 12 V input, field PWM output, relay, CAN, isolated inputs, two 4–20 mA loops, shunt monitor and USB-C.
 
+**Before you start:** Physical access to the board; power off before wiring
+
 - [Marine Board › CAN, relay & I²C](Marine-Board-CAN-relay-I²C) — NMEA 2000 CAN on **U7** (termination jumper **JP1**), SPDT relay contacts on **U12**, and a Qwiic-style I²C port **CN3**.
 - [Marine Board › Field PWM output (CN2)](Marine-Board-Field-PWM-output-CN2) — Low-side PWM drive for the alternator field on **CN2** (+12V BAT, PWM1): MCP1407 gate driver → BUK762R4-60E MOSFET, VS-43CTQ100S freewheel, fused by F3 (15 A class), ~10 A continuous (copper-limited).
 - [Marine Board › Isolated inputs (U13)](Marine-Board-Isolated-inputs-U13) — Opto-isolated **ENBL** and **RPM** inputs and the **TMP1** 1-Wire temperature probe on connector **U13**.

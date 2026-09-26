@@ -13,7 +13,7 @@ User setpoints (layer 3 of the limits model): current, absorption/float/charged 
 Change a number → new target for the charge controller, always clamped below the fixed hard limits (250 A / 14.4 V / 125 °C) which no UI can change. ⚠️ Safety-critical.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN (the router forwards to Sisu-IoT); device powered; Starboard Marine Board fitted and online (#11); human on board
+Also: human on board
 
 ## What you should see
 Numbers show current values; a change takes effect within a control cycle and is kept across reboots.

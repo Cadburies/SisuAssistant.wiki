@@ -4,6 +4,10 @@
 
 Browser chart cockpit on the F8: map with overlays, a right-hand stack of panels, and a status bar. Advisory only — no autopilot link.
 
+![Sisu Nav › App](_img/sisu-nav-app.png)
+
+**Before you start:** On the boat's Sisu Wi-Fi/LAN with the F8 running
+
 - **[Aircraft](Sisu-Nav-Aircraft)**
 - **[Ais](Sisu-Nav-Ais)**
 - **[Bathy](Sisu-Nav-Bathy)**

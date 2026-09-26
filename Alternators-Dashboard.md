@@ -4,6 +4,8 @@
 
 Dual-alternator dashboard: board status, Victron BMS, per-side gauges with setpoints, and a history view.
 
+**Before you start:** On the boat's Sisu Wi-Fi/LAN
+
 - [Alternators › BMS / pack](Alternators-BMS-pack) — Victron BMS state, battery SoC, alarm and alarm detail — the BMS stays the charge authority over the alternators.
 - [Alternators › Board status](Alternators-Board-status) — Top section: both Marine Boards online, house voltage seen by each board, charging flag, and the gauge-band legend.
 - [Alternators › History](Alternators-History) — History view: 1-hour graphs of current and house voltage, and of temperature and field duty, for both sides.

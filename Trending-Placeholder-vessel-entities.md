@@ -16,4 +16,4 @@ None — they are replaced by real sensors when the boards arrive.
 On the boat's Sisu Wi-Fi/LAN
 
 ## What you should see
-Tank tiles `unavailable`, genset status `awaiting marine board` until the levels/genset boards exist (#2).
+Tank tiles `unavailable`, genset status `awaiting marine board` until the levels/genset boards exist.

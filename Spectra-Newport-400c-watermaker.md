@@ -14,4 +14,4 @@ Anything the Spectra touch screen can do.
 On the boat's Sisu Wi-Fi/LAN; watermaker powered
 
 ## What you should see
-Controller page loads; status matches HA's Water dashboard (see #165 for the running flag).
+Controller page loads; status matches HA's Water dashboard ( for the running flag).

@@ -10,8 +10,5 @@ Connectors **U5**, **U6** (loops) and **U4** (shunt sense)
 ## What it does
 Wire 2-wire senders to LVL + 12 V; shunt sense as a twisted pair.
 
-## Before you start
-Physical access to the board; power off before wiring
-
 ## What you should see
 Loop current 4–20 mA maps to tank %; shunt reads house current.
