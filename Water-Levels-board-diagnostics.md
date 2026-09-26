@@ -4,7 +4,7 @@
 
 Debug level, reset reason and loop time for the water-levels Marine Board.
 
-> ❌ Known broken — see the issue tracker.
+> ⚠️ Not yet verified on board.
 
 ## How to get there
 HA → **Water** → section **Levels board diagnostics** · `http://192.168.0.20:8123/lovelace-water/main`
@@ -16,4 +16,4 @@ Change **Debug level** → sets the board's log verbosity (0–3).
 Levels board online (#2)
 
 ## What you should see
-Currently broken: board not yet on the LAN, and the reset-reason row points at a `text_sensor.*` id HA never creates. Tracked in #163.
+Level, reset reason and loop time once the levels board is on the LAN (#2); ids to be confirmed on first registration (#163).

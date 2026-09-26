@@ -4,7 +4,7 @@
 
 Per-board debug-level selector (0–3), last reset reason and main-loop time for the Port and Starboard Marine Boards.
 
-> ❌ Known broken — see the issue tracker.
+> ⚠️ Not yet verified on board.
 
 ## How to get there
 HA → **Engine** → section **Firmware diagnostics** · `http://192.168.0.20:8123/lovelace-engine/main`
@@ -16,4 +16,4 @@ Change **Debug level** → sets the board's runtime log verbosity (0 = quiet …
 Both Marine Boards online (#11)
 
 ## What you should see
-Rows show the level, a reset reason like `Power on` and loop time in ms. Currently broken: the reset-reason rows point at `text_sensor.*` ids that HA never creates (ESPHome text sensors appear as `sensor.*`). Tracked in #163.
+Rows show the level, a reset reason like `Power on` and loop time in ms once the boards register (ids corrected in #163; still to be confirmed on first registration).
