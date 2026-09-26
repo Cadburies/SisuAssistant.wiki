@@ -14,4 +14,4 @@ Paste a key → **Save**; **Clear local** removes the override; reload after cha
 On the boat's Sisu Wi-Fi/LAN with the F8 running
 
 ## What you should see
-Rows show masked previews like `••••1234` and where each key came from; Bing/Apple rows disabled (Not implemented yet). Known issue #168: the Azure key is still returned in full by `/api/config`.
+Rows show masked previews like `••••1234` and where each key came from; Bing/Apple rows disabled (Not implemented yet). No key value is ever returned by any API (Azure imagery is proxied server-side).
