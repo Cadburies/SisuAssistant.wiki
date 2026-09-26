@@ -14,4 +14,4 @@ Display only.
 On the boat's Sisu Wi-Fi/LAN
 
 ## What you should see
-Speeds in kn and TWD in ° with the compass needle matching; TWS max (6h) can read `unknown` shortly after an HA restart. Known issue #162: with YDWG down, wind values freeze at the last YDWG value.
+Speeds in kn and TWD in ° with the compass needle matching; TWS max (6h) can read `unknown` shortly after an HA restart. If the NMEA gateway goes silent, wind values turn `unavailable` after 30 s.

@@ -14,4 +14,4 @@ Display only.
 On the boat's Sisu Wi-Fi/LAN
 
 ## What you should see
-Healthy: age a few seconds, error empty. A dead gateway shows a large age and an error like `No route to host`; Wind using should then name the other gateway. Known issue #162: Wind using can keep saying `ydwg` after YDWG died.
+Healthy: age a few seconds, error empty. A dead gateway shows a large age and an error like `No route to host`; Wind using should then name the other gateway. Wind using switches to the other gateway, or `none` when neither delivers fresh wind.

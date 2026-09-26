@@ -14,4 +14,4 @@ Display only.
 On the boat's Sisu Wi-Fi/LAN (the router forwards to Sisu-IoT); device powered
 
 ## What you should see
-Tiles fill within a minute of boot; depth/wind can be stale while #162 is open.
+Tiles fill within a minute of boot; depth/wind tiles go blank if the NMEA feed goes silent (HA marks them unavailable after 30 s).

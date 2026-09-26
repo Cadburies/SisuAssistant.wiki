@@ -14,4 +14,4 @@ Add/arrange gauges per page; settings stored per browser.
 On the boat's Sisu Wi-Fi/LAN
 
 ## What you should see
-Gauges animate with live data; values freeze if the NMEA source is stale (#162).
+Gauges animate with live data; values freeze at the last reading if the NMEA feed goes silent (Signal K keeps the last value).

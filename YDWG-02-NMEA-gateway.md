@@ -14,4 +14,4 @@ None day to day; configure via its web UI.
 On the boat LAN; N2K backbone powered
 
 ## What you should see
-TCP 1456 accepts connections and streams sentences. Reachable 2026-09-26 while the kernel still reported it down (#162).
+TCP 1456 accepts connections and streams sentences. It can accept TCP yet send no NMEA (seen 2026-09-25/26, #162) — the kernel then treats it as mute and HA values go `unavailable`.

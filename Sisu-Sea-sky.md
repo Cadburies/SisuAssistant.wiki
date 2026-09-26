@@ -14,4 +14,4 @@ Display only; tap a tile for its history.
 On the boat's Sisu Wi-Fi/LAN
 
 ## What you should see
-Live depth and wind from the NMEA gateway; tide times read like `14:45 (in 4h 13m)`; AWS max (6h) can show `unknown` shortly after an HA restart. Known issue #162: with YDWG down, depth/wind/temps can show a stale last value.
+Live depth and wind from the NMEA gateway; tide times read like `14:45 (in 4h 13m)`; AWS max (6h) can show `unknown` shortly after an HA restart. If the NMEA gateway goes silent, these tiles turn `unavailable` after 30 s instead of freezing.

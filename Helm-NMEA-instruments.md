@@ -14,4 +14,4 @@ Display only.
 On the boat's Sisu Wi-Fi/LAN
 
 ## What you should see
-Values update every few seconds; `has fix` = on; position shown in decimal degrees. Known issue #162: with YDWG down, depth/COG/heading/wind freeze at the last YDWG value.
+Values update every few seconds; `has fix` = on; position shown in decimal degrees. If the NMEA gateway goes silent, values turn `unavailable` after 30 s instead of freezing.
