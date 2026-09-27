@@ -4,6 +4,10 @@
 
 Two 12 V 4–20 mA tank-sender loops (**U5** LVL1, **U6** LVL2) and a Kelvin sense input for a 400 A / 75 mV battery shunt (**U4** SH−/SH+).
 
+![Marine Board › Tank loops & battery shunt](_img/LEVELS-MONITOR.png)
+
+![Marine Board › Tank loops & battery shunt](_img/12V-BATTERY-MONITOR.png)
+
 ## How to get there
 Connectors **U5**, **U6** (loops) and **U4** (shunt sense)
 
