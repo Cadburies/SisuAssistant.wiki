@@ -13,4 +13,4 @@ Connector **J1** and the two push buttons
 Hold **Boot**, tap **Reset** to enter download mode; flash with ESPHome.
 
 ## What you should see
-Board enumerates as a USB serial device; logs stream at boot. Schematic shown: status LEDs (v1.9: RGB WS2812B D5 on GPIO1), Reset/Boot buttons and buzzer.
+Board enumerates as a USB serial device; logs stream at boot. RGB status LED (D5): alternators blue idle / green charging / amber warning / red fault / purple shadow; levels green flash = OK, blue = HA API down; freezer cyan = compressor on. **Status LED brightness** number in HA. Schematic shown: status LEDs, Reset/Boot buttons and buzzer.
