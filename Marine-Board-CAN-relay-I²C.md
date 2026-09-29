@@ -2,11 +2,11 @@
 
 # Marine Board › CAN, relay & I²C
 
-NMEA 2000 CAN on **U7** (termination jumper **JP1**), SPDT relay contacts on **U12**, and a Qwiic-style I²C port **CN3**.
+NMEA 2000 CAN on **U7** (termination jumper **JP1**), SPDT relay contacts on **U12** (common fused by F4 10 A), and a Qwiic-style I²C port **CN3**.
 
 ![Marine Board › CAN, relay & I²C](_img/CAN-INTERFACE.png)
 
-![Marine Board › CAN, relay & I²C](_img/OUTPUT-RELAYS.png)
+![Marine Board › CAN, relay & I²C](_img/OUTPUT-RELAY.png)
 
 ## How to get there
 Connectors **U7** (CAN), **U12** (relay NC/CO/NO), **CN3** (I²C)

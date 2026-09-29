@@ -4,7 +4,7 @@
 
 Opto-isolated **ENBL** and **RPM** inputs and the **TMP1** 1-Wire temperature probe on connector **U13**.
 
-![Marine Board › Isolated inputs (U13)](_img/RPM-new.png)
+![Marine Board › Isolated inputs (U13)](_img/RPM.png)
 
 ## How to get there
 Connector **U13** (ENBL, RPM, TMP1)

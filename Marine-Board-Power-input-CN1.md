@@ -2,7 +2,7 @@
 
 # Marine Board › Power input (CN1)
 
-12 V battery in on **CN1** (GND, +12V BAT) through reverse diode, fuse F1, SMBJ18A TVS and filter; USB-C powers logic/programming only.
+12 V battery in on **CN1** (GND, +12V BAT) through reverse diode, fuse F1 (2 A), SMBJ18A TVS and filter; USB-C powers logic/programming only.
 
 ![Marine Board › Power input (CN1)](_img/POWER-AND-FILTERING-3V3-from-5V-merge.png)
 
