@@ -2,7 +2,7 @@
 
 # Sisu › Vessel board
 
-The main Home Assistant board for Sisu: header, sea & sky, source health, live status, cameras and shortcuts to every other dashboard.
+The main Home Assistant board for Sisu: header, sea & sky, source health, live status, cameras, ship-zone links to every other dashboard and shortcuts to the F8 web UIs.
 
 **Before you start:** On the boat's Sisu Wi-Fi/LAN
 
@@ -11,5 +11,6 @@ The main Home Assistant board for Sisu: header, sea & sky, source health, live s
 - [Sisu › Header & forecast](Sisu-Header-forecast) — Top card: date/time, house bank voltage and SoC, alternator charge summary, and the local weather forecast.
 - [Sisu › Live status](Sisu-Live-status) — At-a-glance tiles: house bank, charging, combined alternator current, both alternator boards online, solar, watermaker, tank levels, genset and anchor alarm.
 - [Sisu › Sea & sky](Sisu-Sea-sky) — Tiles for depth, nearest tide station and next high/low tide, air and water temperature, apparent wind (now and 6 h max), sun and moon rise/set.
-- [Sisu › Ship zones (shortcuts)](Sisu-Ship-zones-shortcuts) — Button grid that jumps to every other dashboard and to the Sisu Nav chart app.
+- [Sisu › Ship zones](Sisu-Ship-zones) — Button grid that jumps to every other dashboard (F8 web UIs incl. Sisu Nav are under Shortcuts).
+- [Sisu › Shortcuts](Sisu-Shortcuts) — One-tap buttons from the main board to every web app on the F8 server.
 - [Sisu › Sources](Sisu-Sources) — One tile per data source (on = data flowing) plus the active wind path, and a button to the full Sources dashboard.
