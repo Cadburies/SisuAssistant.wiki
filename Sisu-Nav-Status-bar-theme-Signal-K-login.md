@@ -2,16 +2,16 @@
 
 # Sisu Nav › Status bar, theme & Signal K login
 
-Bottom bar: Signal K connection, position, SOG, ☾ Night / ☀ Day theme toggle and the Signal K sign-in control.
+Bottom bar: Signal K connection, position, SOG, and the ☾ Night / ☀ Day theme toggle. The boat account signs in on its own.
 
 ## How to get there
 Sisu Nav (`http://192.168.0.21:8088`) → bottom of the screen
 
 ## What it does
-**Signal K login** → enter SK username/password (needed for Windex/Instruments/Notes); **☾/☀** toggles theme (saved per browser).
+None for a normal open. If the boat sign-in fails, enter the Signal K username and password. **☾/☀** toggles theme (saved per browser).
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN with the F8 running; Signal K credentials
+On the boat's Sisu Wi-Fi/LAN with the F8 running; `SignalKUser` and `SignalKPwd` in secrets.yaml
 
 ## What you should see
-Logged in: `connected`, position and SOG update; logged out: live panels blank.
+The page opens signed in, with position and SOG. The password form appears only when the boat account is rejected.
