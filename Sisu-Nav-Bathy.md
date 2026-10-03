@@ -2,4 +2,4 @@
 
 # Sisu Nav › Bathy
 
-- [Sisu Nav › Bathymetry](Sisu-Nav-Bathymetry) — Seafloor relief/contour sources (BlueTopo, GEBCO, EMODnet, GMRT, Esri Ocean, MapTiler Ocean, Seascape) harvested like charts. Not for navigation.
+- [Sisu Nav › Bathymetry](Sisu-Nav-Bathymetry) — Seafloor relief, hillshade, and contours for this view. Not a basemap, and not for navigation.

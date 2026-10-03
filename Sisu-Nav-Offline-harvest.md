@@ -2,16 +2,16 @@
 
 # Sisu Nav › Offline harvest
 
-Download tiles of the current view for offline use: provider, tile-count estimate, **Start**, and a resumable Jobs list.
+Download the chart on screen. Keep filling as you pan is per source, and only while that chart is showing.
 
 ## How to get there
-Sisu Nav → **Charts** → pick a harvest provider → **Start**
+Sisu Nav → **Charts** → the chart on screen → **Download the rest**
 
 ## What it does
-**Start** queues a job; **Resume** continues an interrupted one; paid providers ask for a key (**Save on server**).
+**Download the rest** queues a job. **Jobs** resumes an interrupted one. A missing key asks for **Save on server**.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN with the F8 running; internet for forecast/online layers
+On the boat's Sisu Wi-Fi/LAN with the F8 running; internet to fetch tiles
 
 ## What you should see
-Jobs list shows progress and `filled N`; `filled 0 — none landed` if nothing arrived.
+The line names the source and how many tiles are still missing. Jobs show `filled N`, or `filled 0 — none landed`.

@@ -2,6 +2,6 @@
 
 # Sisu Nav › Charts
 
-- [Sisu Nav › Charts basemap](Sisu-Nav-Charts-basemap) — The basemap dropdown: live OpenStreetMap (default), Esri World Imagery, keyed Mapbox/Google/Azure imagery, harvested or imported sets.
-- [Sisu Nav › Offline harvest](Sisu-Nav-Offline-harvest) — Download tiles of the current view for offline use: provider, tile-count estimate, **Start**, and a resumable Jobs list.
-- [Sisu Nav › Imported charts (USB / drop-in)](Sisu-Nav-Imported-charts-USB-drop-in) — Import chart archives you already have (`.mbtiles`, `.pmtiles`, XYZ folders) from the inbox; they appear in the Basemap dropdown.
+- [Sisu Nav › Charts basemap](Sisu-Nav-Charts-basemap) — One Charts list for this view: Auto, imported families, saved imagery, and live Esri, Google, Mapbox, Azure, and OpenStreetMap.
+- [Sisu Nav › Offline harvest](Sisu-Nav-Offline-harvest) — Download the chart on screen. Keep filling as you pan is per source, and only while that chart is showing.
+- [Sisu Nav › Imported charts (USB / drop-in)](Sisu-Nav-Imported-charts-USB-drop-in) — Import chart archives you already have. They join the Charts list for views they cover, grouped by family.

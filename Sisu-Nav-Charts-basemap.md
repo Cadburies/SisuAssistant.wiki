@@ -2,16 +2,16 @@
 
 # Sisu Nav › Charts basemap
 
-The basemap dropdown: live OpenStreetMap (default), Esri World Imagery, keyed Mapbox/Google/Azure imagery, harvested or imported sets.
+One Charts list for this view: Auto, imported families, saved imagery, and live Esri, Google, Mapbox, Azure, and OpenStreetMap.
 
 ## How to get there
-Sisu Nav → right stack → **Charts** → **Basemap**
+Sisu Nav → right stack → **Charts**
 
 ## What it does
-Pick one basemap; layers overlay it.
+Pick a row. A family count expands to the areas in this view; one area paints alone.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN with the F8 running; internet for forecast/online layers; keys for Mapbox/Google/Azure
+On the boat's Sisu Wi-Fi/LAN with the F8 running; internet for live imagery; keys for Mapbox/Google/Azure
 
 ## What you should see
-Map redraws with the chosen tiles; keyed providers need their key in Settings.
+The list follows the view. The selected row outlines its boxes. A saved OpenStreetMap choice stays OpenStreetMap.
