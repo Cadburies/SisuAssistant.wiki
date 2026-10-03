@@ -2,7 +2,7 @@
 
 # Sisu Nav › Charts basemap
 
-One Charts list for this view: Auto, imported families, saved imagery, and live Esri, Google, Mapbox, Azure, and OpenStreetMap, with ArcGIS, Bing, and Google satellite folders on those rows.
+Charts lists Live streams, then Harvested cache for this view, then Downloaded imports. A saved row does not paint the live stream underneath.
 
 ## How to get there
 Sisu Nav → right stack → **Charts**
@@ -14,4 +14,4 @@ Pick a row. A family count expands to the areas in this view; one area paints al
 On the boat's Sisu Wi-Fi/LAN with the F8 running; internet for live imagery; keys for Mapbox/Google/Azure
 
 ## What you should see
-The list follows the view. The selected row outlines its boxes. A saved OpenStreetMap choice stays OpenStreetMap.
+Live, Harvested, then Downloaded. Bing, ArcGIS, and Google satellite stay on their own downloaded rows. The selected row outlines its boxes.

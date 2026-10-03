@@ -14,4 +14,4 @@ Files already in F8 `tiles/manual/`, or inbox (`/data/import`) → Sisu Nav → 
 On the boat's Sisu Wi-Fi/LAN with the F8 running; keep names like `place-navionics-yyyy-mm`, `bingsat`, `arcgis`, `googlesat`
 
 ## What you should see
-ArcGIS joins Esri, Bing joins Azure, Google satellite joins Google, and Navionics sonar is its own row. Bathymetry shows under Depth.
+Bing, ArcGIS, and Google satellite are their own Downloaded rows. Navionics sonar is its own row. Bathymetry shows under Depth.
