@@ -2,16 +2,16 @@
 
 # Sisu Nav › Follow me
 
-Pans the map to **this device's** GPS (not the boat's AIS/Signal K position).
+Pans the map to this device's GPS. On the boat that page is https://192.168.0.21:8443.
 
 ## How to get there
-Sisu Nav → map, top-left **Follow me**
+Sisu Nav → map, top-left **Follow me**. From plain HTTP, use the link **Open the secure page**
 
 ## What it does
-Tap to follow; tap again to stop.
+Accept the certificate warning once, allow location, then tap to follow. Tap again to stop.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN with the F8 running; HTTPS or localhost (plain HTTP on the LAN cannot read device GPS)
+On the boat's Sisu Wi-Fi/LAN with the F8 running; the secure page, then the browser location prompt
 
 ## What you should see
-Over plain `http://192.168.0.21:8088` the browser refuses location — expected; the gold boat icon still shows the boat.
+The map centers on this device. The gold boat stays the boat. Plain HTTP explains why and links to the secure page.
