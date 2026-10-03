@@ -2,13 +2,13 @@
 
 # Sisu Nav › Wind roses
 
-Historical wind roses from this boat's own logged wind (InfluxDB `Sisu_1m`), plus an opt-in community map.
+Historical wind roses from this boat's own logged wind (InfluxDB `Sisu_1m`), a rose per anchor spot (auto-detected, synced to SisuMate), plus an opt-in community map.
 
 ## How to get there
 Sisu Nav → **Layers** (top of map) → **Wind roses** → **Roses** panel
 
 ## What it does
-Pick last N days / N months / month-of-year; click a rose cell for samples; **Share** opts in to the community map.
+Pick last N days / N months / month-of-year; click a rose cell for samples; **Share** opts in to the community map. Source **Anchor spots** → spot list / click a spot for steadiness, swing, hours; **Detect now**.
 
 ## Before you start
 On the boat's Sisu Wi-Fi/LAN with the F8 running

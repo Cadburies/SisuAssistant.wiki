@@ -2,4 +2,4 @@
 
 # Sisu Nav › Roses
 
-- [Sisu Nav › Wind roses](Sisu-Nav-Wind-roses) — Historical wind roses from this boat's own logged wind (InfluxDB `Sisu_1m`), plus an opt-in community map.
+- [Sisu Nav › Wind roses](Sisu-Nav-Wind-roses) — Historical wind roses from this boat's own logged wind (InfluxDB `Sisu_1m`), a rose per anchor spot (auto-detected, synced to SisuMate), plus an opt-in community map.
