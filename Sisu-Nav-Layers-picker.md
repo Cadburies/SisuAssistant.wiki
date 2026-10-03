@@ -2,7 +2,7 @@
 
 # Sisu Nav › Layers picker
 
-Overlay picker for every map layer (wind, sky, AIS, bathymetry, currents, cables, marks, ensembles, waves, POI, aircraft, satellites).
+Overlay picker for every map layer (wind, sky, AIS, bathymetry, currents, cables, marks, saved chart coverage, ensembles, waves, POI, aircraft, satellites).
 
 ## How to get there
 Sisu Nav → **Layers** button (top of the map)
