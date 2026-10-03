@@ -2,16 +2,16 @@
 
 # Sisu Nav › Imported charts (USB / drop-in)
 
-Import chart archives you already have. They join the Charts list for views they cover, grouped by family.
+Zone folders named place-product-date join the chart for that product, and Import all reads the product word for the kind.
 
 ## How to get there
-Copy files to the F8 inbox (`/data/import`) → Sisu Nav → **Charts** → **Add from USB**
+Files already in F8 `tiles/manual/`, or inbox (`/data/import`) → Sisu Nav → **Charts** → **Add from USB**
 
 ## What it does
-Pick folder and files, choose kind (nautical/satellite/bathymetry) → **Import selected**.
+**Import all in this folder** for a mixed drop. **Import selected** checks a subset. The kind dropdown applies when the name does not say.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN with the F8 running; files already in the inbox
+On the boat's Sisu Wi-Fi/LAN with the F8 running; keep names like `place-navionics-yyyy-mm`, `bingsat`, `arcgis`, `googlesat`
 
 ## What you should see
-Nautical and satellite files show as one family row in this view. Bathymetry shows under Depth.
+ArcGIS joins Esri, Bing joins Azure, Google satellite joins Google, and Navionics sonar is its own row. Bathymetry shows under Depth.

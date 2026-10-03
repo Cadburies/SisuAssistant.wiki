@@ -2,7 +2,7 @@
 
 # Sisu Nav › Charts basemap
 
-One Charts list for this view: Auto, imported families, saved imagery, and live Esri, Google, Mapbox, Azure, and OpenStreetMap.
+One Charts list for this view: Auto, imported families, saved imagery, and live Esri, Google, Mapbox, Azure, and OpenStreetMap, with ArcGIS, Bing, and Google satellite folders on those rows.
 
 ## How to get there
 Sisu Nav → right stack → **Charts**
