@@ -8,7 +8,7 @@ Historical wind roses from this boat's own logged wind (InfluxDB `Sisu_1m`), a r
 Sisu Nav → **Layers** (top of map) → **Wind roses** → **Roses** panel
 
 ## What it does
-Pick last N days / N months / month-of-year; click a rose cell for samples; **Share** opts in to the community map. Source **Anchor spots** → spot list / click a spot for steadiness, swing, hours; **Detect now**.
+Pick last N days / N months / month-of-year; click a rose cell for samples; **Share** opts in to the community map. Source **Anchor spots** → spot list / click a spot for steadiness, swing, hours; **Detect now**; **Include marinas & slips** (bow line + wind on bow/beam/stern).
 
 ## Before you start
 On the boat's Sisu Wi-Fi/LAN with the F8 running
