@@ -8,10 +8,10 @@ SV3C PoE camera (watches the dinghy at the aft cockpit): Off / On / Sentry modes
 HA → **Sisu** → **Cameras** (mode) or Settings → Devices → **Aft Camera** (reboot / set time) · camera `192.168.0.33`
 
 ## What it does
-Choose **Mode**: Off (no stream), On (live stream), Sentry (motion → burst + timed snapshots); **Reboot** restarts the camera; **Set system date and time** syncs its clock.
+Choose **Mode**: Off (no stream), On (live stream), Sentry (motion → burst + timed snapshots); **Reinit** after a power cycle reloads ONVIF and sets the clock; **Reboot** restarts the camera; **Set system date and time** syncs its clock.
 
 ## Before you start
 Camera powered on the PoE switch
 
 ## What you should see
-Mode shows the choice; stream live when reachable; last snapshot summary names the trigger and time. While the camera is offline no snapshot is taken and the last-snapshot time does not move.
+Mode shows the choice; stream live when reachable; last snapshot summary names the trigger and time. While the camera is offline no snapshot is taken and the last-snapshot time does not move. **Reinit** reloads ONVIF, waits until the stream is back, then sets the clock.
