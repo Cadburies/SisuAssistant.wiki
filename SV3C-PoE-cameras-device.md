@@ -2,12 +2,12 @@
 
 # SV3C PoE cameras (device)
 
-Two SV3C PoE cameras (aft `.33`, forward `.34`) controlled by HA over ONVIF.
+Two SV3C PoE cameras (forward `.33`, aft `.34`) controlled by HA over ONVIF. Roles swapped 2026-10-04: forward is MAC `F0:00:00:40:4E:96`, aft is MAC `F0:00:00:41:BC:CE`.
 
 > ⚠️ Not yet verified on board.
 
 ## How to get there
-Device web UIs `http://192.168.0.33/` and `http://192.168.0.34/`
+Device web UIs `http://192.168.0.33/` (forward) and `http://192.168.0.34/` (aft)
 
 ## What it does
 Camera settings on the device; modes from HA (Cameras).
