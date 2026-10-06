@@ -11,4 +11,4 @@ HA → **Water** → first section · `http://192.168.0.20:8123/lovelace-water/m
 Display only.
 
 ## What you should see
-In storage: Autostore countdown like `Autostore : 6d 10h 13m`, flush/alarm `off`, product ppm `unavailable` (only measured while making water).
+In storage: Autostore countdown like `Autostore : 6d 10h 13m`, flush/alarm `off`, product ppm `unavailable` (only measured while making water), Running `off` (page 10 Autostore is not running,). Running `on` only while starting/making water.
