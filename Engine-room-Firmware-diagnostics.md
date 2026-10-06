@@ -16,4 +16,4 @@ Change **Debug level** → sets the board's runtime log verbosity (0 = quiet …
 Both Marine Boards online
 
 ## What you should see
-Rows show the level, a reset reason like `Power on` and loop time in ms once the boards register (ids corrected in; still to be confirmed on first registration).
+Rows show the level, a reset reason like `Power on` and loop time in ms once the boards register. Ids are area + device + name (`engine_port_alternator_port_*`, `engine_starboard_alternator_starboard_*`), the same rule as the live freezer. Confirm on first registration.

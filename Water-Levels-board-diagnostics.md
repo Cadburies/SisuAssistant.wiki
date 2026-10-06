@@ -16,4 +16,4 @@ Change **Debug level** → sets the board's log verbosity (0–3).
 Levels board online
 
 ## What you should see
-Level, reset reason and loop time once the levels board is on the LAN; ids to be confirmed on first registration.
+Level, reset reason and loop time once the levels board is on the LAN. Ids are `saloon_water_levels_*` (area Saloon + device Water Levels + name). Confirm on first registration.
