@@ -8,7 +8,7 @@ ESP32 devices live on Sisu-IoT; people on Sisu reach their web pages through the
 People: browser on Sisu → `http://192.168.10.4x/` · agents: `scripts/ha-ssh.sh` then `curl http://192.168.10.4x/`
 
 ## What it does
-Open a device's own web page (ESPHome web_server) or its OTA/API from HA.
+Open a device's own web page (ESPHome web_server; Marine Boards ask for user `sisu` / `marine_board_web_password`,) or its OTA/API from HA.
 
 ## Before you start
 On the boat's Sisu Wi-Fi/LAN; device powered and on Sisu-IoT
