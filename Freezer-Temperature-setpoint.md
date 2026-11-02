@@ -8,10 +8,10 @@ Current freezer temperature gauge and the thermostat to set the target.
 HA → **Freezer** → section **Temperature** · `http://192.168.0.20:8123/lovelace-freezer/main`
 
 ## What it does
-Drag/tap the **Setpoint** thermostat → changes the target temperature on the freezer controller.
+Drag/tap the **Setpoint** thermostat. The target is −30 °C to +20 °C in 1 °C steps, with freeze at −5 °C and fridge at 4 °C.
 
 ## Before you start
 Freezer controller online
 
 ## What you should see
-Temperature well below 0 °C and near the target when running; entities `unavailable` if the controller is offline.
+Temperature near the target when running; entities `unavailable` if the controller is offline.

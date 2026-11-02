@@ -2,7 +2,7 @@
 
 # Freezer › Power & status
 
-Local battery voltage, compressor state, battery-low and probe-fail flags, and whether the controller is online.
+Local battery voltage, compressor state, firmware cut-out, probe fail, and whether the controller is online.
 
 ## How to get there
 HA → **Freezer** → section **Power & status** · `http://192.168.0.20:8123/lovelace-freezer/main`
@@ -14,4 +14,4 @@ Display only.
 Freezer controller online
 
 ## What you should see
-Battery ~12–13 V, compressor cycling on/off, alarms `off`, Online `on`. Online `off` whenever the controller is not reachable.
+Battery ~12–13 V, compressor cycling, firmware cut-out and probe fail `off`, Online `on`. Online `off` when the controller is not reachable. The cut-out follows Low, Med, or High once is flashed.
