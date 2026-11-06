@@ -4,7 +4,7 @@
 
 Low-side PWM drive for the alternator field on **CN2** (+12V BAT, PWM): MCP1407 gate driver → BUK762R4-60E MOSFET, VS-43CTQ100S freewheel, fused by F3 (10 A), ~10 A continuous (copper-limited).
 
-![Marine Board › Field PWM output (CN2)](_img/PWM-DRIVERS.png)
+![Marine Board › Field PWM output (CN2)](_img/PWM-Drivers.png)
 
 ## How to get there
 Connector **CN2**

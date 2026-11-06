@@ -11,7 +11,7 @@ Files already in F8 `tiles/manual/`, or inbox (`/data/import`) → Sisu Nav → 
 **Import all in this folder** for a mixed drop. **Import selected** checks a subset. The kind dropdown applies when the name does not say.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN with the F8 running; keep names like `place-navionics-yyyy-mm`, `bingsat`, `arcgis`, `googlesat`
+On the boat's Sisu Wi-Fi/LAN with the F8 running; keep names like `place-navionics-yyyy-mm`, `bingsat`, `arcgis`, `googlesat`, or drop a Navionics folder (`T08`, `T32`, `MBM`, `lsc`)
 
 ## What you should see
-Bing, ArcGIS, and Google satellite are their own Downloaded rows. Navionics sonar is its own row. Bathymetry shows under Depth.
+Bing, ArcGIS, and Google satellite are their own Downloaded rows. Navionics Live Sonar is its own row when the view overlaps its tiles. A Navionics folder is one inbox row and becomes `navionics-sonarchart`, `navionics-s57`, `navionics-nautical`, and `navionics-live-sonar` for that month. Only Live Sonar is drawn. Bathymetry shows under Depth.
