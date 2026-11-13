@@ -2,7 +2,7 @@
 
 # Sisu Nav › Layers picker
 
-Overlay picker for every map layer (wind, sky, AIS, bathymetry, currents, cables, marks, saved chart coverage, ensembles, waves, POI, aircraft, satellites).
+Overlay picker for every map layer (wind, sky, AIS, bathymetry, currents, cables, marks, saved chart coverage, ensembles, waves, POI, aircraft, satellites). The Chart section sets the Poseidon detail preset and the chart groups, including land fill and outlines.
 
 ## How to get there
 Sisu Nav → **Layers** button (top of the map)
