@@ -2,7 +2,7 @@
 
 # Saloon display › Home page
 
-5×2 tile grid: air and water temperature, depth, AWS max, sunrise/sunset, high/low tide and moonrise/moonset.
+5×2 tile grid: air and water temperature (each as °C / °F), depth, AWS max, sunrise/sunset, high/low tide and moonrise/moonset.
 
 ## How to get there
 Saloon display → Home (first page; swipe right from Wind)
