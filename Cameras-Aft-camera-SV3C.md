@@ -14,4 +14,4 @@ Choose **Mode**: Off (no stream), On (live stream), Sentry (motion → burst + t
 Camera powered on the PoE switch
 
 ## What you should see
-Mode shows the choice; stream live when reachable; last snapshot summary names the trigger and time. While the camera is offline no snapshot is taken and the last-snapshot time does not move. **Reinit** reloads ONVIF, waits until the stream is back, then sets the clock.
+Mode shows the choice; stream live when reachable; last snapshot summary names the trigger and time. While the camera is offline the last-snapshot time does not move and notification `aft_camera_down` stays up. In Sentry that notification also stays up while the saved JPEG is under 1000 bytes. In On mode it clears when the stream entity is back. ONVIF is reloaded at most every 30 minutes until the stream is back. **Reinit** reloads ONVIF, waits until the stream is back, then sets the clock.

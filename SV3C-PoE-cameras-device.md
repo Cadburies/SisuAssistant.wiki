@@ -16,4 +16,4 @@ Camera settings on the device; modes from HA (Cameras).
 On the boat LAN; PoE switch powered
 
 ## What you should see
-Web UI and ONVIF answer. Observed offline 2026-09-26.
+Web UI and ONVIF answer when the camera is powered. On 2026-11-17 neither unit answered ARP. Aft's last real JPEG was 2026-10-24 03:52. Forward has had no snapshot since 2026-08-15.
