@@ -14,4 +14,4 @@ Pick a row. A family count expands to the areas in this view; one area paints al
 On the boat's Sisu Wi-Fi/LAN with the F8 running; internet for live imagery; keys for Mapbox/Google/Azure
 
 ## What you should see
-Live, Harvested, then Downloaded. Bing, ArcGIS, and Google satellite stay on their own downloaded rows. Gold file boxes appear only with Layers → Saved chart coverage on.
+Live, Harvested, then Downloaded. Bing, ArcGIS, and Google satellite stay on their own downloaded rows. Gold file boxes appear only with Layers → Saved chart coverage on. Check Poseidon export compares each file with the hash written before the copy.
