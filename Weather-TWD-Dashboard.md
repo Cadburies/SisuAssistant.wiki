@@ -2,7 +2,7 @@
 
 # Weather TWD › Dashboard
 
-True-wind-at-anchor dashboard: forecast, live wind with TWD compass, wind history at four time scales, and atmosphere.
+True-wind-at-anchor dashboard: forecast, live wind with TWD compass, wind history at four time scales, atmosphere, and the battery runtime (net load and time to 20% / 10% SoC).
 
 **Before you start:** On the boat's Sisu Wi-Fi/LAN
 
