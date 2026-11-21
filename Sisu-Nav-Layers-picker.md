@@ -14,4 +14,4 @@ Toggle overlays; grey rows say **not yet** or **one at a time (off X first)** fo
 On the boat's Sisu Wi-Fi/LAN with the F8 running
 
 ## What you should see
-Fresh browser: AIS, weather wind and wind-discrepancy on; choices saved per browser.
+Fresh browser: AIS, weather wind and wind-discrepancy on; choices saved per browser. Overlay colours come from `sisu-nav/web/src/plugins/map/chartPalette.ts`, derived from the Poseidon export.
