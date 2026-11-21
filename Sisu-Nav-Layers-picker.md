@@ -2,16 +2,16 @@
 
 # Sisu Nav › Layers picker
 
-Overlay picker for every map layer (wind, sky, AIS, bathymetry, currents, cables, marks, saved chart coverage, ensembles, waves, POI, aircraft, satellites). The Chart section sets the Poseidon detail preset and the chart groups, including land fill and outlines.
+One **Map sources** sheet (Base / Overlays / Downloads) for every chart and layer action. Overlays are grouped Sea floor, Nautical chart, Weather, Traffic, Safety, Places, Reference with active counts; one-of groups switch in one click. Nautical chart carries the Poseidon detail preset and variant; Sea floor carries the source selector and pin.
 
 ## How to get there
-Sisu Nav → **Layers** button (top of the map)
+Sisu Nav → **Layers** button (top of the map) → **Overlays**
 
 ## What it does
-Toggle overlays; grey rows say **not yet** or **one at a time (off X first)** for mutex groups (particles, ensembles, bathy-relief).
+Toggle overlays. Grey rows say **not yet**; the old **off X first** mutex dead end is gone.
 
 ## Before you start
 On the boat's Sisu Wi-Fi/LAN with the F8 running
 
 ## What you should see
-Fresh browser: AIS, weather wind and wind-discrepancy on; choices saved per browser. Overlay colours come from `sisu-nav/web/src/plugins/map/chartPalette.ts`, derived from the Poseidon export.
+Fresh browser: **Navigation** detail, AIS, weather wind and wind-discrepancy on; choices saved per browser. Overlay colours come from `sisu-nav/web/src/plugins/map/chartPalette.ts`, derived from the Poseidon export.

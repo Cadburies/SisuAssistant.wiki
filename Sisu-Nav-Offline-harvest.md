@@ -5,7 +5,7 @@
 Download the chart on screen. Keep filling as you pan is per source, and only while that chart is showing.
 
 ## How to get there
-Sisu Nav → **Charts** → the chart on screen → **Download the rest**
+Sisu Nav → **Layers** → **Downloads** → the chart on screen → **Download the rest**
 
 ## What it does
 **Download the rest** queues a job. **Jobs** resumes an interrupted one. A missing key asks for **Save on server**.
