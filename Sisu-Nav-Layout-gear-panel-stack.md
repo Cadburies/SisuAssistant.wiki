@@ -14,4 +14,4 @@ Tick/untick panels and use ↑/↓ to reorder; click **Layout** again to leave e
 On the boat's Sisu Wi-Fi/LAN with the F8 running
 
 ## What you should see
-Changes apply immediately and are saved per browser/device (phone and laptop can differ).
+Changes apply immediately and are saved per browser/device (phone and laptop can differ). Panels sit in NOW / WEATHER / TRAFFIC / PLAN / CHARTS / SETUP; NOW is always open, and only one domain plus one panel inside it expand at a time. The editor labels each panel's domain.
