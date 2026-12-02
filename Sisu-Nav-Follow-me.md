@@ -2,7 +2,7 @@
 
 # Sisu Nav › Follow me
 
-Pans the map to this device's GPS. On the boat that page is https://192.168.0.21:8443.
+Pans the map to this device's GPS. On the boat that page is <https://192.168.0.21:8443>.
 
 ## How to get there
 Sisu Nav → map, top-left **Follow me**. From plain HTTP, use the link **Open the secure page**
