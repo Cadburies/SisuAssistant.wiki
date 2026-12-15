@@ -2,12 +2,12 @@
 
 # Marine Board › USB-C, Reset & Boot
 
-USB-C (**J1**) for flashing, serial logs and 5 V logic power; **Reset** and **Boot** buttons for recovery.
+USB-C (**J1** on v1.9, **J2** on v2.0) for flashing, serial logs and 5 V logic power; **Reset** and **Boot** buttons for recovery.
 
 ![Marine Board › USB-C, Reset & Boot](_img/LEDS-BUTTONS-BUZZER.png)
 
 ## How to get there
-Connector **J1** and the two push buttons
+The USB-C connector (**J1** on v1.9, **J2** on v2.0) and the two push buttons
 
 ## What it does
 Hold **Boot**, tap **Reset** to enter download mode; flash with ESPHome.
