@@ -8,7 +8,7 @@ Button grid that jumps to every other dashboard (F8 web UIs incl. Sisu Nav are u
 HA → **Sisu** → section **Ship zones** · `http://192.168.0.20:8123/lovelace/default_view`
 
 ## What it does
-Tap **Engine / Alternators / Power / Water / Helm / Weather TWD / Sources** → opens that dashboard; **Saloon** → opens the Water dashboard.
+Tap **Engine / Alternators / Power / Water / Helm / Weather TWD / Sources** → opens that dashboard; **Saloon** → opens the Saloon guest view (`/lovelace-saloon`,).
 
 ## What you should see
-Each tap lands on the named dashboard; Saloon's target is under review.
+Each tap lands on the named dashboard.
