@@ -11,7 +11,7 @@ The order to bring a new alternator board into service: flash, Shadow ON, verify
 Each step uses the Shadow, setpoints and fault-clear controls above. ⚠️ Safety-critical.
 
 ## Before you start
-On the boat's Sisu Wi-Fi/LAN (the router forwards to Sisu-IoT); device powered; a person aboard with meters; engine running for the last steps
+On the boat's Sisu Wi-Fi/LAN (the router forwards to SisuIoT); device powered; a person aboard with meters; engine running for the last steps
 
 ## What you should see
 Readings match the meters within tolerance before Shadow goes OFF; any fault latches the field off.

@@ -2,7 +2,7 @@
 
 # Network › Router & firewall rules
 
-The GL-BE9300 routes between Sisu and Sisu-IoT with explicit firewall allows (people → HA, HA → every ESP, LAN → MQTT, phones → F8) and keeps Guest isolated.
+The GL-BE9300 routes between Sisu and SisuIoT with explicit firewall allows (people → HA, HA → every ESP, LAN → MQTT, phones → F8) and keeps Guest isolated.
 
 ## How to get there
 Browser on Sisu → `http://192.168.0.1` → GL.iNet admin
