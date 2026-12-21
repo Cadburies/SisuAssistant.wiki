@@ -4,6 +4,7 @@
 
 - **[Alternators](Alternators-Dashboard)**
 - **[Cameras](Home-Assistant-Cameras)**
+- **[EMAAX](EMAAX-Dashboard)**
 - **[Engine room](Engine-room-Dashboard)**
 - **[Freezer](Freezer-Dashboard)**
 - **[Helm](Helm-Dashboard)**
